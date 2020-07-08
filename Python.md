@@ -16,11 +16,14 @@ To install packages from a requirements file
 Upgrading a package
 `pip3 install --upgrade package_name`
 
-#Setting up Virtual Env
-
+# Setting up Virtual Env
+Install
 `sudo apt install python3-venv`
 
+Create a project using venv
 `python3 -m venv kproject`
+
+Activate the venv
 `source kproject/bin/activate`
 
 When done

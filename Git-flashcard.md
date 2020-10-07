@@ -14,3 +14,7 @@ To undo the most recent five commits and recommit their changes as a single comm
 
 **$ git reset --soft HEAD˜5**
 **$ git commit**
+
+To undo the most recent commit
+
+**$git revert HEAD**
